@@ -1,2 +1,5 @@
-# Check-Palindrome-String
-This Python program checks whether a given string reads the same forward and backward.
+s = input("Enter a string: ")
+if s == s[::-1]:
+    print("Palindrome")
+else:
+    print("Not a Palindrome")
